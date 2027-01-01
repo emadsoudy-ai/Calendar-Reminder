@@ -1,0 +1,6 @@
+{
+  "name": "RemindFlow",
+  "description": "Sync Google Calendar appointments, auto-match client contacts, and schedule custom WhatsApp reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

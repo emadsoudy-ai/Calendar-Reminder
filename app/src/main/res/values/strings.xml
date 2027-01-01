@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RemindFlow</string>
+    <string name="nav_appointments">Schedule</string>
+    <string name="nav_templates">Templates</string>
+    <string name="nav_queue">Reminders</string>
+    <string name="nav_settings">Settings</string>
+</resources>
